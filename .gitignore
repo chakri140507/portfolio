@@ -1,0 +1,23 @@
+# Local backups
+/portfolio-before-redesign.zip
+
+# Dependencies and generated output
+/node_modules/
+/dist/
+/coverage/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+/.vscode/
+/.idea/
+
+# Temporary files and OS metadata
+*.tmp
+*.tmp.*
+*.log
+*-verify.cjs
+Thumbs.db
+Desktop.ini
+.DS_Store

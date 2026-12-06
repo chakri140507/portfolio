@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#060b14">
+<meta name="description" content="Chakradhar Reddy’s portfolio of UI/UX design and web development projects.">
+<title>Chakradhar Reddy — Design & Development</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script defer src="journey.js"></script>
+<script defer src="media/land-data.js"></script>
+<script defer src="globe.js"></script>
+<script defer src="interactions.js"></script>
+</head>
+<body>
+<a class="skip" href="#hero-title">Skip to content</a>
+<main>
+<div class="scene-slot" id="home"><section class="scene hero" aria-labelledby="hero-title">
+  <header class="topbar wrap">
+    <a class="brand" href="#home"><img src="media/logo.png" alt="" width="42" height="42"><span>CHAKRADHAR<strong>REDDY</strong></span></a>
+    <nav aria-label="Home navigation"><a href="#home" aria-current="page">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <a class="button ghost connect" href="#contact">Let's connect ↗</a>
+  </header>
+  <div class="hero-grid wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="signal"></span> DESIGN &amp; DEVELOPMENT</p>
+      <h1 id="hero-title" tabindex="-1">Chakradhar<br><em>Reddy.</em></h1>
+      <p class="hero-lede">I design interfaces and build for the web.</p>
+      <p class="intro">Computer Science student exploring the intersection of UI/UX, frontend development, and the small interactions that make a product feel right.</p>
+      <div class="actions"><a class="button primary" href="#projects" data-magnetic>Explore my work <span aria-hidden="true">↗</span></a><a class="button ghost" href="#about">About me <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <figure class="hero-visual" data-portrait-depth aria-label="Portrait of Chakradhar Reddy">
+      <div class="portrait-rig"><div class="ring"></div><div class="portrait-dock"><div class="portrait-mask" id="profile-photo"><img src="media/portrait.jpg" alt="Chakradhar Reddy" width="538" height="538" fetchpriority="high"><i class="scan"></i></div></div><div class="crosshair"></div></div>
+      <figcaption><span class="signal"></span> CHAKRADHAR REDDY <span> / </span> PROFILE</figcaption>
+    </figure>
+  </div>
+  <a href="#about" class="scroll-cue"><span aria-hidden="true"></span> SCROLL TO EXPLORE</a>
+</section></div>
+<div class="scene-slot" id="about"><section class="scene about" aria-labelledby="about-title">
+  <div class="about-field" aria-hidden="true"></div>
+  <svg class="about-circuits" viewBox="0 0 1440 880" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path d="M0 215h128l66-66h139m-333 88h173l89-89h148m-410 550h186l90-90h104m-380 115h222l38-38h95M1440 129h-208l-78 78h-87m373-51h-178l-41 41h-82m301 455h-149l-73 73h-128m350-51h-114l-89 90h-181"/>
+    <circle cx="333" cy="149" r="3"/><circle cx="355" cy="685" r="3"/><circle cx="1067" cy="207" r="3"/><circle cx="1056" cy="764" r="3"/>
+  </svg>
+  <div class="wrap about-dashboard">
+    <header class="about-title"><p class="eyebrow">ABOUT ME</p><h2 id="about-title">Who Am I?</h2></header>
+    <figure class="identity-visual" data-portrait-depth data-about-tilt aria-label="Portrait of Chakradhar Reddy">
+      <div class="identity-card-inner">
+        <div class="identity-card-frame" aria-hidden="true"></div>
+        <div class="portrait-rig">
+          <div class="ring"></div><div class="identity-reticle" aria-hidden="true"></div>
+          <div class="portrait-dock"></div><div class="crosshair"></div>
+        </div>
+        <figcaption><strong>Chakradhar Reddy</strong><span>Designer &amp; Developer</span></figcaption>
+      </div>
+    </figure>
+    <div class="about-copy">
+
+      <div class="about-bento">
+        <article class="bento-panel bento-intro" data-about-tilt>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7a4 4 0 1 0 8 0 4 4 0 1 0-8 0m-3 14v-2a7 7 0 0 1 14 0v2"/></svg><h3>Personal Introduction</h3>
+          <p>I’m Chakradhar Reddy, a Computer Science student who designs interfaces and builds for the web. I enjoy experimenting with ideas that make everyday experiences better.</p>
+        </article>
+        <article class="bento-panel bento-education" data-about-tilt id="experience">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6"/></svg><h3>Education</h3><p class="bento-highlight">B.Tech · Computer Science & Engineering</p><p>KL University, Vijayawada · 2024–2028</p>
+        </article>
+        <article class="bento-panel bento-design" data-about-tilt>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 12-8 6-8-6 8-12Zm0 0v10m-3 0h6"/></svg><h3>UI/UX Design</h3><p class="bento-highlight">Interface design</p><p>I explore how to make digital products clearer and easier to use.</p>
+        </article>
+        <article class="bento-panel bento-development" data-about-tilt>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg><h3>Development</h3><p class="bento-highlight">Web development</p><p>I build for the web with HTML, CSS, and JavaScript.</p>
+        </article>
+        <article class="bento-panel bento-interests" data-about-tilt>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8c0 5-8 10-8 10S4 13 4 8a4 4 0 0 1 8-1 4 4 0 0 1 8 1Z"/></svg><h3>Personal Interests</h3><p class="bento-highlight">Badminton & music</p><p>I also enjoy learning something new outside design and coding.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section></div>
+<div class="scene-slot" id="skills"><section class="scene skills" aria-labelledby="skills-title">
+  <div class="wrap section-head skills-head"><p class="eyebrow">MY TECHNICAL TOOLKIT</p><h2 id="skills-title">Skills &amp; Expertise</h2><p class="skills-subtitle">Where creativity meets technology.</p></div>
+  <div class="wrap neural-grid">
+    <div class="chamber-floor" aria-hidden="true"></div>
+    <div class="chamber-core">
+      <div class="projection" aria-hidden="true"></div>
+      <div class="platform" aria-hidden="true">
+        <div class="platform-base"></div><div class="platform-rim"></div><div class="platform-dials"></div><div class="platform-center"></div>
+      </div>
+      <div class="brain-rig">
+        <div class="orbit-system" aria-hidden="true"><i></i><i></i><i></i></div>
+        <figure class="brain"><img src="media/brain.jpg" width="510" height="420" alt="Glowing holographic brain suspended above an energy platform" loading="lazy"><i aria-hidden="true"></i></figure>
+      </div>
+    </div>
+    <svg class="neural-lines" viewBox="0 0 1200 560" preserveAspectRatio="none" aria-hidden="true">
+      <defs><path id="neural-route-0" d="M600 250H508L455 174H345L303 142H236" pathLength="100"/><path id="neural-route-1" d="M600 286H518L458 362H338L296 402H234" pathLength="100"/><path id="neural-route-2" d="M600 250H706L751 187H857L897 152H969" pathLength="100"/><path id="neural-route-3" d="M600 286H693L750 355H865L908 397H969" pathLength="100"/></defs>
+      <g class="neural-route" style="--route-delay:0s"><use href="#neural-route-0"/><use class="pulses" href="#neural-route-0"/></g>
+      <g class="neural-route" style="--route-delay:0.64s"><use href="#neural-route-1"/><use class="pulses" href="#neural-route-1"/></g>
+      <g class="neural-route" style="--route-delay:1.28s"><use href="#neural-route-2"/><use class="pulses" href="#neural-route-2"/></g>
+      <g class="neural-route" style="--route-delay:1.92s"><use href="#neural-route-3"/><use class="pulses" href="#neural-route-3"/></g>
+      <circle cx="236" cy="142" r="4"/><circle cx="234" cy="402" r="4"/><circle cx="969" cy="152" r="4"/><circle cx="969" cy="397" r="4"/>
+    </svg>
+    <article class="skill programming" style="--route-delay:0s">
+      <div class="skill-surface"></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg><span class="skill-signal" aria-hidden="true"></span>
+      <h3>Programming</h3><ul><li>Python</li><li>Java</li></ul>
+    </article>
+    <article class="skill design" style="--route-delay:0.64s">
+      <div class="skill-surface"></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 12-8 6-8-6 8-12Zm0 0v10m-3 0h6"/></svg><span class="skill-signal" aria-hidden="true"></span>
+      <h3>UI/UX Design</h3><ul><li>Figma</li><li>Canva</li></ul>
+    </article>
+    <article class="skill web" style="--route-delay:1.28s">
+      <div class="skill-surface"></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 9h18m-13 3 2 2-2 2m5 0h3"/></svg><span class="skill-signal" aria-hidden="true"></span>
+      <h3>Web Development</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+    </article>
+    <article class="skill database" style="--route-delay:1.92s">
+      <div class="skill-surface"></div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"/></svg><span class="skill-signal" aria-hidden="true"></span>
+      <h3>Database</h3><ul><li>MySQL</li></ul>
+    </article>
+  </div>
+</section></div>
+<div class="scene-slot" id="projects"><section class="scene projects" aria-labelledby="projects-title">
+  <div class="wrap section-head project-head">
+    <div><p class="eyebrow">SELECTED WORK</p><h2 id="projects-title">Featured projects</h2></div>
+    <div class="categories" role="group" aria-label="Project categories">
+      <button type="button" data-category-target="UI/UX" aria-pressed="true">UI/UX</button><button type="button" data-category-target="Frontend" aria-pressed="false">Frontend</button><button type="button" data-category-target="Fullstack" aria-pressed="false">Fullstack</button><button type="button" data-category-target="Database" aria-pressed="false">Database</button>
+    </div>
+  </div>
+  <div class="gallery-shell">
+    <ul class="gallery" tabindex="0" aria-label="Project gallery. Use left and right arrows to browse.">
+      <li class="project-slide" data-category="UI/UX"><article class="project-card yemme">
+<img src="media/yemme.jpg" width="380" height="235" alt="Yemme interface preview" loading="lazy">
+<div class="project-copy"><span class="eyebrow">UI/UX</span><h3>Yemme</h3><p>A food ordering concept for delivery, dine-in reservations, and tracking.</p>
+<div class="actions"><button type="button" class="button small" data-project aria-label="View Project: Yemme">View Project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button type="button" class="button ghost small" data-repo aria-label="GitHub repository information for Yemme">GitHub</button></div></div></article></li>
+      <li class="project-slide" data-category="UI/UX"><article class="project-card carequeue">
+<img src="media/carequeue.jpg" width="380" height="235" alt="CareQueue interface preview" loading="lazy">
+<div class="project-copy"><span class="eyebrow">UI/UX</span><h3>CareQueue</h3><p>A healthcare app concept for booking appointments, tracking queues, and getting updates.</p>
+<div class="actions"><button type="button" class="button small" data-project aria-label="View Project: CareQueue">View Project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button type="button" class="button ghost small" data-repo aria-label="GitHub repository information for CareQueue">GitHub</button></div></div></article></li>
+      <li class="project-slide" data-category="Frontend"><article class="project-card netflix">
+<img src="media/netflix.jpg" width="380" height="235" alt="Netflix Clone interface preview" loading="lazy">
+<div class="project-copy"><span class="eyebrow">Frontend</span><h3>Netflix Clone</h3><p>An HTML and CSS recreation of a streaming interface for browsing movies and television.</p>
+<div class="actions"><button type="button" class="button small" data-project aria-label="View Project: Netflix Clone">View Project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button type="button" class="button ghost small" data-repo aria-label="GitHub repository information for Netflix Clone">GitHub</button></div></div></article></li>
+      <li class="project-slide" data-category="Fullstack"><article class="project-card placement">
+<img src="media/placement.jpg" width="380" height="235" alt="Placement Interaction System interface preview" loading="lazy">
+<div class="project-copy"><span class="eyebrow">Fullstack</span><h3>Placement Interaction System</h3><p>A dashboard for tracking placement records, recruitment drives, and applications.</p>
+<div class="actions"><button type="button" class="button small" data-project aria-label="View Project: Placement Interaction System">View Project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button type="button" class="button ghost small" data-repo aria-label="GitHub repository information for Placement Interaction System">GitHub</button></div></div></article></li>
+      <li class="project-slide" data-category="Database"><article class="project-card database-status"><div class="project-copy"><span class="eyebrow">DATABASE</span><h3>Database work</h3><p>This category is in progress.</p></div></article></li>
+    </ul>
+  </div>
+  <div class="gallery-controls wrap">
+    <div class="gallery-position"><span id="gallery-count">01 / 05</span><progress id="gallery-progress" value="1" max="5" aria-label="Gallery progress"></progress></div>
+    <div class="actions"><button type="button" class="icon-button previous" aria-label="Previous gallery item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button type="button" class="icon-button next" aria-label="Next gallery item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+  </div>
+</section></div>
+<div class="scene-slot" id="contact"><section class="scene contact" aria-labelledby="contact-title">
+  <div class="wrap contact-layout">
+    <div class="contact-copy">
+      <p class="eyebrow"><span class="signal"></span> CONTACT</p><h2 id="contact-title">Let’s connect.</h2>
+      <p>Have a project in mind or want to talk about design and development? Get in touch.</p>
+      <figure class="globe">
+        <div class="globe-surface">
+          <img class="globe-fallback" src="media/globe-fallback.svg" alt="Blue globe showing illuminated continents" width="480" height="480" loading="lazy">
+          <canvas id="contact-globe" role="img" aria-label="Interactive globe. Drag horizontally or use the arrow keys to rotate." hidden></canvas>
+        </div>
+        <figcaption id="globe-instruction" hidden>Drag to rotate · Arrow keys when focused</figcaption>
+      </figure>
+    </div>
+    <form id="contact-form" class="glass contact-form" action="mailto:chalriramala1123@gmail.com" method="post" enctype="text/plain">
+      <h3>Compose a message</h3>
+      <label class="contact-field"><input name="name" autocomplete="name" maxlength="100" placeholder=" " aria-describedby="name-error" required><span>Full Name</span><small id="name-error" class="field-error" hidden></small></label>
+      <label class="contact-field"><input name="email" type="email" autocomplete="email" maxlength="254" placeholder=" " aria-describedby="email-error" required><span>Email Address</span><small id="email-error" class="field-error" hidden></small></label>
+      <label class="contact-field"><input name="subject" maxlength="140" placeholder=" " aria-describedby="subject-error" required><span>Subject</span><small id="subject-error" class="field-error" hidden></small></label>
+      <label class="contact-field"><textarea name="message" rows="4" maxlength="1800" placeholder=" " aria-describedby="message-error" required></textarea><span>Message</span><small id="message-error" class="field-error" hidden></small></label>
+      <button class="button primary" type="submit" data-magnetic>Open email draft ↗</button>
+      <p class="form-note">Review and send the draft from your email app.</p>
+      <p id="contact-status" role="status"></p>
+    </form>
+    <div class="contact-links" aria-label="Contact methods">
+      <a class="communication-card" href="https://wa.me/919182306821"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12 7L4 20l1.5-4A8 8 0 1 1 20 11.5ZM9 8c.4 3 3 5.5 6 6l1-1.6-2-1-1 1a6 6 0 0 1-3-3l1-1-1-2L9 8Z"/></svg><span><strong>WhatsApp</strong><small>Start a chat</small></span><b aria-hidden="true">↗</b></a>
+      <div class="communication-card email-card"><a href="mailto:chalriramala1123@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM4 7l8 6 8-6"/></svg><span><strong>Email</strong><small>chalriramala1123@gmail.com</small></span></a><button type="button" id="copy-email" aria-label="Copy email address" title="Copy email address"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM4 16V4h12"/></svg></button></div>
+      <a class="communication-card" href="https://github.com/chakri140507"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-3a3 3 0 0 0-1-2.5c3-.4 5.5-1.5 5.5-5a4 4 0 0 0-1-2.8 4 4 0 0 0-.1-3s-1-.3-3.4 1.2a12 12 0 0 0-6 0C6.6 5.4 5.6 5.7 5.6 5.7a4 4 0 0 0-.1 3 4 4 0 0 0-1 2.8c0 3.5 2.5 4.6 5.5 5A3 3 0 0 0 9 19v3"/></svg><span><strong>GitHub</strong><small>Browse repositories</small></span><b aria-hidden="true">↗</b></a>
+      <p class="copy-status" id="copy-status" role="status"></p>
+    </div>
+  </div>
+</section></div>
+</main>
+<footer class="wrap footer"><span>Chakradhar Reddy</span><a href="#home">Back to Home ↑</a></footer>
+<dialog id="project-preview" aria-labelledby="project-dialog-title"><form method="dialog"><button class="button ghost small">Close</button></form><h2 id="project-dialog-title"></h2><img alt=""><p class="dialog-description"></p><p class="dialog-links"></p></dialog>
+<div class="identity-flight" aria-hidden="true"><div class="flight-dock"></div></div>
+</body>
+</html>
